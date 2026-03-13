@@ -1,0 +1,1 @@
+select Avg(`Shipping Days`) AS avg_shipping_Days from orders;
